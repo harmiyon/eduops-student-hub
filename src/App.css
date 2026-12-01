@@ -1,0 +1,81 @@
+#root {
+  min-height: 100vh;
+}
+
+.eduops {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 48px 24px;
+  background: #f6f3eb;
+}
+
+.eduops-card {
+  width: min(720px, 100%);
+  padding: 56px;
+
+  background: #fffdf8;
+  border: 1px solid #ded8ca;
+  border-radius: 16px;
+
+  box-shadow: 0 12px 35px rgba(36, 48, 45, 0.07);
+}
+
+.demo-badge {
+  display: inline-flex;
+  align-items: center;
+
+  margin-bottom: 28px;
+  padding: 7px 12px;
+
+  color: #755515;
+  background: #f3e5bb;
+  border: 1px solid #e4cf94;
+  border-radius: 999px;
+
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+}
+
+.eduops h1 {
+  margin: 0;
+
+  color: #145b54;
+
+  font-size: clamp(3rem, 7vw, 5rem);
+  line-height: 0.95;
+  letter-spacing: -0.05em;
+}
+
+.eduops h2 {
+  max-width: 620px;
+  margin: 24px 0 0;
+
+  color: #24302d;
+
+  font-size: clamp(1.35rem, 3vw, 2rem);
+  line-height: 1.25;
+  font-weight: 650;
+  letter-spacing: -0.025em;
+}
+
+.eduops p {
+  max-width: 610px;
+  margin: 24px 0 0;
+
+  color: #65706c;
+
+  font-size: 1.05rem;
+  line-height: 1.75;
+}
+
+@media (max-width: 640px) {
+  .eduops {
+    padding: 24px 16px;
+  }
+
+  .eduops-card {
+    padding: 36px 28px;
+  }
+}
