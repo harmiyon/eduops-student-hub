@@ -1,6 +1,7 @@
 import './App.css'
 import Sidebar from './components/Sidebar'
 import Header from './components/Header'
+import Dashboard from './pages/Dashboard'
 
 function App() {
   return (
@@ -9,17 +10,7 @@ function App() {
 
       <main className="app-main">
         <Header />
-
-        <section className="dashboard-placeholder">
-          <div>
-            <span className="section-label">Operational Action Centre</span>
-            <h2>Good morning.</h2>
-            <p>
-              This dashboard will show what needs attention, what is due today,
-              what may become a risk, and what is coming next.
-            </p>
-          </div>
-        </section>
+        <Dashboard />
       </main>
     </div>
   )
