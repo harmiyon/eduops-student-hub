@@ -1,5 +1,6 @@
 import KpiCard from '../components/KpiCard'
 import { dashboardKpis } from '../data/dashboard'
+import ActionRequired from '../components/ActionRequired'
 
 function Dashboard() {
   return (
@@ -24,6 +25,8 @@ function Dashboard() {
           <KpiCard key={kpi.id} kpi={kpi} />
         ))}
       </section>
+      
+      <ActionRequired />
     </>
   )
 }
