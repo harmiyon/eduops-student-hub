@@ -2,80 +2,245 @@
   min-height: 100vh;
 }
 
-.eduops {
+button {
+  border: 0;
+}
+
+.app-shell {
   min-height: 100vh;
   display: grid;
-  place-items: center;
-  padding: 48px 24px;
+  grid-template-columns: 250px 1fr;
   background: #f6f3eb;
 }
 
-.eduops-card {
-  width: min(720px, 100%);
-  padding: 56px;
+/* Sidebar */
 
-  background: #fffdf8;
-  border: 1px solid #ded8ca;
-  border-radius: 16px;
+.sidebar {
+  min-height: 100vh;
+  padding: 28px 20px;
 
-  box-shadow: 0 12px 35px rgba(36, 48, 45, 0.07);
+  background: #173f3a;
+  color: #f9f7f0;
+
+  border-right: 1px solid rgba(255, 255, 255, 0.08);
 }
 
-.demo-badge {
-  display: inline-flex;
+.sidebar-brand {
+  display: flex;
   align-items: center;
+  gap: 12px;
 
-  margin-bottom: 28px;
-  padding: 7px 12px;
+  padding: 0 8px 28px;
+}
 
-  color: #755515;
+.brand-mark {
+  width: 42px;
+  height: 42px;
+
+  display: grid;
+  place-items: center;
+
+  border-radius: 12px;
+
+  background: #e8c66a;
+  color: #173f3a;
+
+  font-size: 1.15rem;
+  font-weight: 800;
+}
+
+.sidebar-brand strong {
+  display: block;
+  font-size: 1.15rem;
+}
+
+.sidebar-brand span {
+  display: block;
+  margin-top: 3px;
+
+  color: #bcd0cc;
+
+  font-size: 0.74rem;
+}
+
+.sidebar-nav {
+  display: grid;
+  gap: 6px;
+}
+
+.nav-item {
+  width: 100%;
+
+  padding: 11px 12px;
+
+  background: transparent;
+  color: #cbdad7;
+
+  border-radius: 10px;
+
+  text-align: left;
+  font-size: 0.9rem;
+  font-weight: 600;
+
+  cursor: pointer;
+}
+
+.nav-item:hover {
+  background: rgba(255, 255, 255, 0.07);
+  color: white;
+}
+
+.nav-item.active {
+  background: #f8f5ed;
+  color: #173f3a;
+}
+
+/* Main workspace */
+
+.app-main {
+  min-width: 0;
+  padding: 32px 40px 48px;
+}
+
+.app-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.page-eyebrow,
+.section-label {
+  color: #8b6719;
+
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.app-header h1 {
+  margin: 6px 0 0;
+
+  color: #21312e;
+
+  font-size: 2rem;
+  letter-spacing: -0.04em;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.demo-pill {
+  padding: 8px 12px;
+
   background: #f3e5bb;
+  color: #755515;
+
   border: 1px solid #e4cf94;
   border-radius: 999px;
 
-  font-size: 0.8rem;
-  font-weight: 700;
-  letter-spacing: 0.03em;
+  font-size: 0.76rem;
+  font-weight: 750;
 }
 
-.eduops h1 {
-  margin: 0;
+.role-switcher {
+  min-width: 160px;
+  padding: 8px 12px;
+
+  background: #fffdf8;
+
+  border: 1px solid #ded8ca;
+  border-radius: 10px;
+}
+
+.role-switcher span {
+  display: block;
+
+  color: #7a827f;
+
+  font-size: 0.68rem;
+}
+
+.role-switcher strong {
+  display: block;
+  margin-top: 2px;
+
+  color: #263936;
+
+  font-size: 0.82rem;
+}
+
+/* Dashboard */
+
+.dashboard-placeholder {
+  margin-top: 48px;
+  padding: 42px;
+
+  background: #fffdf8;
+
+  border: 1px solid #ded8ca;
+  border-radius: 16px;
+
+  box-shadow: 0 10px 30px rgba(36, 48, 45, 0.05);
+}
+
+.dashboard-placeholder h2 {
+  margin: 10px 0 0;
 
   color: #145b54;
 
-  font-size: clamp(3rem, 7vw, 5rem);
-  line-height: 0.95;
-  letter-spacing: -0.05em;
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  letter-spacing: -0.045em;
 }
 
-.eduops h2 {
-  max-width: 620px;
-  margin: 24px 0 0;
+.dashboard-placeholder p {
+  max-width: 700px;
+  margin: 18px 0 0;
 
-  color: #24302d;
+  color: #67716e;
 
-  font-size: clamp(1.35rem, 3vw, 2rem);
-  line-height: 1.25;
-  font-weight: 650;
-  letter-spacing: -0.025em;
+  line-height: 1.7;
 }
 
-.eduops p {
-  max-width: 610px;
-  margin: 24px 0 0;
+/* Responsive */
 
-  color: #65706c;
+@media (max-width: 900px) {
+  .app-shell {
+    grid-template-columns: 210px 1fr;
+  }
 
-  font-size: 1.05rem;
-  line-height: 1.75;
+  .app-main {
+    padding: 28px 24px;
+  }
+
+  .app-header {
+    flex-direction: column;
+  }
 }
 
-@media (max-width: 640px) {
-  .eduops {
+@media (max-width: 680px) {
+  .app-shell {
+    display: block;
+  }
+
+  .sidebar {
+    min-height: auto;
+  }
+
+  .sidebar-nav {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .app-main {
     padding: 24px 16px;
   }
 
-  .eduops-card {
-    padding: 36px 28px;
+  .header-actions {
+    align-items: flex-start;
+    flex-direction: column;
   }
 }

@@ -1,25 +1,28 @@
 import './App.css'
+import Sidebar from './components/Sidebar'
+import Header from './components/Header'
 
 function App() {
   return (
-  <main className="eduops">
-    <section className="eduops-card">
-      <div className="demo-badge">
-        Portfolio Demo | Fictional Data
-      </div>
+    <div className="app-shell">
+      <Sidebar />
 
-      <h1>EduOps</h1>
+      <main className="app-main">
+        <Header />
 
-      <h2>Student Operations & Experience Management System</h2>
-
-      <p>
-        An internal operations workspace for managing student journeys,
-        parent follow-ups, classes, attendance, retention, and operational
-        actions.
-      </p>
-    </section>
-  </main>
-)
+        <section className="dashboard-placeholder">
+          <div>
+            <span className="section-label">Operational Action Centre</span>
+            <h2>Good morning.</h2>
+            <p>
+              This dashboard will show what needs attention, what is due today,
+              what may become a risk, and what is coming next.
+            </p>
+          </div>
+        </section>
+      </main>
+    </div>
+  )
 }
 
 export default App
